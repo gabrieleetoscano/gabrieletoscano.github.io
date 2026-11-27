@@ -5,55 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Data engineering projects by Gabriele Toscano</title>
 <meta name="description" content="Data pipelines, BigQuery, PySpark and cloud data architecture projects." />
+<meta name="theme-color" content="#060913" />
+<meta name="color-scheme" content="dark" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Data engineering projects by Gabriele Toscano" />
 <meta property="og:description" content="Data pipelines, BigQuery, PySpark and cloud data architecture projects." />
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Unbounded:wght@400..800&display=swap" />
 <link rel="stylesheet" href="../css/styles.css" />
-<script>
-  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
-</script>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<header class="top">
-  <a class="me" href="../home/">Gabriele Toscano<span>Business Intelligence Specialist, Madrid</span></a>
-  <ul>
-    <li><a href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener">GitHub</a></li>
-    <li><a href="https://www.linkedin.com/in/gabriele-toscano-928188234/" target="_blank" rel="noopener">LinkedIn</a></li>
-    <li><a href="https://www.youtube.com/@DeHechoCiencia" target="_blank" rel="noopener">YouTube</a></li>
-    <li><a href="mailto:gabrieleetoscano@outlook.it">Email</a></li>
-  </ul>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../home/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#F2C811"/><path d="M21.66 10.34A8 8 0 1 0 24 16h-6.5" fill="none" stroke="#060913" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gabriele Toscano</span></a>
+    <nav aria-label="Main">
+      <ul class="menu">
+        <li><a data-nav="home" href="../home/">Home</a></li>
+        <li><a data-nav="power-bi-projects" href="../power-bi-projects/">Power BI</a></li>
+        <li><a data-nav="data-engineering-projects" href="../data-engineering-projects/">Data Engineering</a></li>
+        <li><a data-nav="python-projects" href="../python-projects/">Python</a></li>
+        <li><a data-nav="de-hecho" href="../de-hecho/">De Hecho</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="ico" href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.84 1.18 3.1 0 4.44-2.7 5.41-5.27 5.7.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+      <a class="ico" href="https://www.linkedin.com/in/gabriele-toscano-928188234/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 4.97 8.5 2.5 2.5 0 0 1 4.98 3.5ZM3 9.75h4V21H3V9.75ZM9.5 9.75h3.83v1.54h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V21h-4V9.75Z"/></svg></a>
+      <a class="ico" href="https://www.youtube.com/@DeHechoCiencia" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    </div>
+  </div>
 </header>
-<main class="sheet">
+<div class="drawer" id="drawer">
+  <ul>
+    <li><a style="--i:0" data-nav="home" href="../home/">Home</a></li>
+    <li><a style="--i:1" data-nav="power-bi-projects" href="../power-bi-projects/">Power BI</a></li>
+    <li><a style="--i:2" data-nav="data-engineering-projects" href="../data-engineering-projects/">Data Engineering</a></li>
+    <li><a style="--i:3" data-nav="python-projects" href="../python-projects/">Python</a></li>
+    <li><a style="--i:4" data-nav="de-hecho" href="../de-hecho/">De Hecho</a></li>
+  </ul>
+  <div class="drawer-links">
+    <a class="ico" href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.84 1.18 3.1 0 4.44-2.7 5.41-5.27 5.7.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+    <a class="ico" href="https://www.linkedin.com/in/gabriele-toscano-928188234/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 4.97 8.5 2.5 2.5 0 0 1 4.98 3.5ZM3 9.75h4V21H3V9.75ZM9.5 9.75h3.83v1.54h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V21h-4V9.75Z"/></svg></a>
+    <a class="ico" href="https://www.youtube.com/@DeHechoCiencia" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a>
+    <a class="ico" href="mailto:gabrieleetoscano@outlook.it" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+  </div>
+</div>
+<main>
 
-  <section class="title">
-    <h1>Data engineering</h1>
-    <p>End-to-end pipelines, SQL transformations, BigQuery workloads and cloud data architecture.</p>
-  </section>
-  <section class="block split">
-    <h2>Not published yet</h2>
-    <div class="prose" style="display:grid;gap:18px">
-      <p>I'm documenting these projects now: SQL pipelines, BigQuery ETL, PySpark transformations and Google Cloud workflows. They will be published on this page.</p>
-      <p class="muted">Technologies: SQL and PL/SQL, BigQuery, Google Cloud, PySpark, dbt, ETL and ELT, Azure Data Factory, Apache Spark.</p>
-      <p>Until then, the code I share is on <a href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener">GitHub</a>, and the finished work is in the <a href="../power-bi-projects/">Power BI reports</a>.</p>
+  <section class="page-hero">
+    <div class="glow b" style="width:520px;height:520px;right:-140px;top:-220px"></div>
+    <div class="wrap">
+      <span class="kicker" data-r>In preparation</span>
+      <h1 data-r style="--i:1">Data engineering</h1>
+      <p data-r style="--i:2">End-to-end pipelines, SQL transformations, BigQuery workloads and cloud data architecture.</p>
     </div>
   </section>
-  <div class="foot">© 2026 Gabriele Toscano</div>
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="soon" data-r="zoom">
+        <div>
+          <h2>Not published yet</h2>
+          <p>I'm documenting these projects now: SQL pipelines, BigQuery ETL, PySpark transformations and Google Cloud workflows. They will be published on this page.</p>
+          <div class="btns">
+            <a class="btn" href="../power-bi-projects/">See the Power BI reports <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn ghost" href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.84 1.18 3.1 0 4.44-2.7 5.41-5.27 5.7.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg> GitHub</a>
+          </div>
+        </div>
+        <div>
+          <div class="loader" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div></div>
+          <div class="tags" style="margin-top:28px"><span>SQL and PL/SQL</span><span>BigQuery</span><span>Google Cloud</span><span>PySpark</span><span>dbt</span><span>ETL and ELT</span><span>Azure Data Factory</span><span>Apache Spark</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+<footer class="foot">
+  <div class="wrap">
+    <div>© 2026 Gabriele Toscano, Madrid</div>
+    <ul>
+      <li><a href="https://github.com/gabrieleetoscano" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/gabriele-toscano-928188234/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.youtube.com/@DeHechoCiencia" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="mailto:gabrieleetoscano@outlook.it">Email</a></li>
+    </ul>
+  </div>
+</footer>
 
-<nav class="tabs" aria-label="Pages">
-  <ul>
-    <li><a data-nav="home" href="../home/">Overview</a></li>
-    <li><a data-nav="power-bi-projects" href="../power-bi-projects/">Power BI</a></li>
-    <li><a data-nav="data-engineering-projects" href="../data-engineering-projects/">Data Engineering</a></li>
-    <li><a data-nav="python-projects" href="../python-projects/">Python</a></li>
-    <li><a data-nav="de-hecho" href="../de-hecho/">De Hecho</a></li>
-  </ul>
-  <button class="theme" type="button"><span class="to-dark">Dark<i> theme</i></span><span class="to-light">Light<i> theme</i></span></button>
-</nav>
 <script src="../js/main.js"></script>
 </body>
 </html>
