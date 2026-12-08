@@ -134,7 +134,8 @@ h3 { font-family: var(--body); font-size: 1.1875rem; font-weight: 600; letter-sp
 .event { display: inline-flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px; border-radius: 999px; border: 1px solid rgba(242, 200, 17, .45); background: linear-gradient(90deg, rgba(242, 200, 17, .16), rgba(123, 97, 255, .10)); font-size: 0.9375rem; font-weight: 500; color: var(--text); margin-bottom: 28px; backdrop-filter: blur(8px); }
 .event i { width: 34px; height: 34px; border-radius: 50%; background: var(--yellow); color: #060913; display: grid; place-items: center; box-shadow: 0 0 24px rgba(242, 200, 17, .6); }
 .event i svg { width: 18px; height: 18px; }
-.champ h1 { font-size: clamp(1.625rem, 2.5vw, 2.3rem); line-height: 1.1; }
+.champ h1 { font-size: clamp(1.625rem, 3.05vw, 2.8rem); line-height: 1.08; }
+.champ .hero-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 48px; }
 .champ h1 .line:last-child > span { background: linear-gradient(90deg, var(--yellow), #FFE58A 45%, var(--yellow)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .champ .lead { font-size: 1.0625rem; }
 .champ .btns { margin-top: 30px; }
