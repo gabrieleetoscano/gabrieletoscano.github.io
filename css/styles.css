@@ -148,6 +148,14 @@ h3 { font-family: var(--body); font-size: 1.1875rem; font-weight: 600; letter-sp
 .live-bar > i { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--line-2); }
 .live-bar > i:first-child { background: #FF5F57; } .live-bar > i:nth-child(2) { background: #FEBC2E; } .live-bar > i:nth-child(3) { background: #28C840; margin-right: 6px; }
 .report3d { overflow: hidden; cursor: pointer; }
+.report3d img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 17px; }
+.shot { display: block; width: 100%; text-align: left; cursor: pointer; }
+.shot .live-in { display: block; position: relative; }
+.shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .9s var(--ease); }
+.shot:hover img { transform: scale(1.03); }
+.shot-go { position: absolute; right: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 10px; padding: 13px 20px; border-radius: 999px; background: var(--yellow); color: #060913; font-weight: 600; transition: transform .35s var(--ease); }
+.shot-go svg { width: 18px; height: 18px; }
+.shot:hover .shot-go { transform: translateY(-3px); }
 .report3d .live-embed { aspect-ratio: 1.6; border-radius: 17px; overflow: hidden; }
 .report3d iframe { pointer-events: none; }
 .report3d-link { position: absolute; inset: 0; z-index: 2; border-radius: 18px; }
